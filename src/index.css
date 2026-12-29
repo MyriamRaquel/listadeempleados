@@ -1,0 +1,16 @@
+#root{
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+main{
+    flex-grow: 1;
+}
+
+.tamanoimagen {
+ max-width: 60px;
+ max-height: 60px;
+ object-fit: cover; /* Recorta la foto sin aplastarla */
+ flex-shrink: 0;
+} 
